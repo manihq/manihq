@@ -39,17 +39,17 @@ I build Android apps in Kotlin, write backend services with Ktor, and practise d
 
 | Library | What it does |
 |---|---|
-| [OtpView](https://github.com/ManiRamesh18/OtpView) | OTP input for Jetpack Compose and Views: paste-aware, auto-focus, custom cells, SMS autofill |
-| [Beacon](https://github.com/ManiRamesh18/Beacon) | Lightweight analytics SDK: event batching, offline SQLite queue, background upload with WorkManager |
+| [OtpView](https://github.com/manihq/OtpView) | OTP input for Jetpack Compose and Views: paste-aware, auto-focus, custom cells, SMS autofill |
+| [Beacon](https://github.com/manihq/Beacon) | Lightweight analytics SDK: event batching, offline SQLite queue, background upload with WorkManager |
 
 ### 📌 Projects
 
 | Project | What it is |
 |---|---|
-| [Ktor](https://github.com/ManiRamesh18/Ktor) | Customer REST API in Ktor 3 with a layered design, validation, consistent errors and route tests |
-| [SoundsSphere](https://github.com/ManiRamesh18/SoundsSphere) | A music player app for Android, built from a Figma design |
-| [To-Do](https://github.com/ManiRamesh18/To-Do) | A task manager app for Android in Kotlin |
-| [XChange](https://github.com/ManiRamesh18/XChange) | An Android app that uses Google's Gemini API |
+| [Ktor](https://github.com/manihq/Ktor) | Customer REST API in Ktor 3 with a layered design, validation, consistent errors and route tests |
+| [SoundsSphere](https://github.com/manihq/SoundsSphere) | A music player app for Android, built from a Figma design |
+| [To-Do](https://github.com/manihq/To-Do) | A task manager app for Android in Kotlin |
+| [XChange](https://github.com/manihq/XChange) | An Android app that uses Google's Gemini API |
 
 ### 🧩 Problem solving
 
