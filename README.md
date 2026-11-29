@@ -2,7 +2,7 @@
 
 **Android Developer at Zoho** · Chennai, India
 
-I build Android apps in Kotlin, write backend services with Ktor, and practise data structures and algorithms on LeetCode. Lately I've been building small, focused Android libraries.
+I build Android apps in Kotlin, write backend services with Ktor, and practise data structures and algorithms on LeetCode. Lately I've been building Android developer tooling and AI-powered apps.
 
 ### 🛠️ Skills
 
@@ -30,7 +30,6 @@ I build Android apps in Kotlin, write backend services with Ktor, and practise d
 
 ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat&logo=ktor&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
@@ -41,11 +40,15 @@ I build Android apps in Kotlin, write backend services with Ktor, and practise d
 |---|---|
 | [OtpView](https://github.com/manihq/OtpView) | OTP input for Jetpack Compose and Views: paste-aware, auto-focus, custom cells, SMS autofill |
 | [Beacon](https://github.com/manihq/Beacon) | Lightweight analytics SDK: event batching, offline SQLite queue, background upload with WorkManager |
+| [performance-guard](https://github.com/manihq/performance-guard) | Catches function-level performance regressions in CI: Kotlin compiler plugin, KSP, runtime histograms, Gradle plugin and baseline checks |
 
 ### 📌 Projects
 
 | Project | What it is |
 |---|---|
+| [expense-tracker](https://github.com/manihq/expense-tracker) | AI expense assistant: type "Log $45 lunch with client" and an LLM agent turns it into a categorised, budget-checked record. Compose, streaming replies, Room, biometric lock |
+| [ai-chat-android](https://github.com/manihq/ai-chat-android) | AI chat app in Jetpack Compose with MVVM, Retrofit and DataStore |
+| [ai-chat-backend](https://github.com/manihq/ai-chat-backend) | FastAPI backend for the chat app: auth, conversations and LLM calls |
 | [Ktor](https://github.com/manihq/Ktor) | Customer REST API in Ktor 3 with a layered design, validation, consistent errors and route tests |
 | [SoundsSphere](https://github.com/manihq/SoundsSphere) | A music player app for Android, built from a Figma design |
 | [To-Do](https://github.com/manihq/To-Do) | A task manager app for Android in Kotlin |
