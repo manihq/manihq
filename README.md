@@ -89,3 +89,6 @@ I solve data structures and algorithms problems regularly on [LeetCode](https://
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mani-ramesh)
 [![X](https://img.shields.io/badge/@ManiR1832-000000?style=flat&logo=x&logoColor=white)](https://x.com/ManiR1832)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/dareitnot54/)
+![Discord](https://img.shields.io/badge/Discord-mark__19__.-5865F2?style=flat&logo=discord&logoColor=white)
+
+Discord: `mark_19_.`
